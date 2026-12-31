@@ -29,6 +29,7 @@ jobs:
         run: |
           curl -fsSL --retry 3 https://github.com/diffblue/cbmc/releases/download/cbmc-6.11.0/ubuntu-24.04-cbmc-6.11.0-Linux.deb -o cbmc.deb
           echo 'b3721aa541038384d7801ea3aeabbcddc3e8845ac8f1cbff637cf8dec7481ac8  cbmc.deb' | sha256sum -c -
+          mkdir -p build/tools
           dpkg-deb -x cbmc.deb build/tools
           echo "$GITHUB_WORKSPACE/build/tools/usr/bin" >> "$GITHUB_PATH"
       - run: python3 native/verify.py
