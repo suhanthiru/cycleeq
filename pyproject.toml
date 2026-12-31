@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cycleeq"
+version = "0.1.0"
+description = "Equivalence and counterexample replay for a sampled controller's recovery gate"
+requires-python = ">=3.11"
+dependencies = ["z3-solver==4.15.4.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "hypothesis>=6"]
+
+[tool.setuptools]
+packages = ["cycleeq"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
