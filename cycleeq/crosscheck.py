@@ -23,7 +23,10 @@ from .symbolic import candidate, different, reference, reset, symbolic_frame
 
 
 def solve(source, timeout_ms=15000):
-    s = cvc5.Solver()
+    # Each query has its own term manager, parser and solver. In particular
+    # the symbol 'bits' changes sort as the recovery window changes.
+    manager = cvc5.TermManager()
+    s = cvc5.Solver(manager)
     s.setOption("tlimit-per", str(timeout_ms))
     s.setOption("produce-models", "true")
     p = cvc5.InputParser(s)
@@ -149,7 +152,9 @@ def main():
     args = p.parse_args()
     result = audit(args.native)
     args.out.parent.mkdir(exist_ok=True, parents=True)
-    args.out.write_text(json.dumps(result, indent=2) + "\n", encoding="utf8")
+    args.out.write_text(
+        json.dumps(result, indent=2) + "\n", encoding="utf8", newline="\n"
+    )
     print(
         result["induction"],
         result["fresh_bmc_queries"],

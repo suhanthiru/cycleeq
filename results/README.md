@@ -20,6 +20,12 @@ Install the test dependencies for cvc5. On Visual Studio use
 Results go under `build/results`. Witnesses can differ by solver
 version. The recorded witnesses are independently replayed in the test suite.
 
+The second solver is pinned to cvc5 1.5.0. An earlier 1.3.2 Windows run
+intermittently failed while parsing correctly typed bit-vector declarations.
+The Windows and Linux jobs now both check the full set of obligations and
+replay the resulting models. A smaller regression test reuses the symbol
+`bits` at 106 successive widths and checks the exact unsigned model value.
+
 The C harness links the pinned, unmodified reference controller and a
 two-word shift-register gate. Each challenge includes an ordinary sequence
 wrap, dropout and restoration, plus seeded boundary values and stale orders.

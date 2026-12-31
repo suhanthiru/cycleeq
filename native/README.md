@@ -10,6 +10,10 @@ uses the pinned Ubuntu package. The [local result](../results/cbmc.json)
 records the commands and individual assertions. The test requires an equality
 failure when the early-enable fault is substituted.
 
+On Windows, run the check from **Developer PowerShell for Visual Studio**
+so that the Microsoft C preprocessor and its include paths are available.
+Both `Get-Command cl` and `Get-Command cbmc` should resolve there.
+
 The harness links [the original C](../reference/chassis.c) and the candidate
 in [gate.c](gate.c). It checks reset and **one arbitrary related step**.
 The window is any integer in 1–100. The counter is any streak up to that

@@ -21,6 +21,19 @@ def test_empty_and_duplicate_results_are_errors():
         solve(source + "(check-sat)\n(check-sat)")
 
 
+def test_fresh_parsers_reuse_the_symbol_at_different_widths():
+    # Exercise both exact model decoding and bit widths above 64 bits.
+    for width in [*range(1, 101), 100, 65, 1, 32, 7, 2]:
+        maximum = (1 << width) - 1
+        query = (
+            "(set-logic QF_BV)\n"
+            f"(declare-fun bits () (_ BitVec {width}))\n"
+            f"(assert (= bits (bvnot (_ bv0 {width}))))\n"
+            "(check-sat)\n"
+        )
+        assert solve(query) == ("sat", {"bits": maximum})
+
+
 def test_archived_minima():
     folder = Path(__file__).parents[1] / "results"
     summary = json.loads((folder / "crosscheck.json").read_text())

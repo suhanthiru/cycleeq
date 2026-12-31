@@ -3,6 +3,21 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
+  windows-replay:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e '.[test]'
+      - run: python -m pytest -q tests/test_crosscheck.py
+      - run: cmake -S native -B build/native
+      - run: cmake --build build/native --config Release
+      - run: python -m cycleeq.crosscheck --native build/native/Release/gate_replay.exe
+      - name: Compare second-solver decisions and replay counts
+        run: |
+          git diff --no-index --ignore-cr-at-eol results/crosscheck.json build/results/crosscheck.json
   browser:
     runs-on: ubuntu-latest
     steps:
