@@ -31,7 +31,11 @@ now equal to capture. The age check therefore passes. Labels need not be
 ordered across calls. This exercises the timestamp order predicate, without
 proving a floating-point conversion or the 35 ms age threshold. The sole
 trigonometric replacement is tan(0) = 0, with an assertion requiring its
-argument to equal zero. The remaining control state is initialized to zero
+argument to equal zero. For portable CBMC semantics, the proof-only
+[translation unit](chassis_proof.c) expands isfinite on double arguments
+as the two ordered bounds from −DBL_MAX through DBL_MAX. This avoids an
+unmodeled glibc compiler builtin. The native tests use the system math library.
+The remaining control state is initialized to zero
 and its closure under this fixture is checked.
 
 ## 2. Do the actual programs match their executable models on positive demand?

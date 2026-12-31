@@ -14,7 +14,7 @@ def check(variant):
         "cbmc",
         "native/induction.c",
         "native/gate.c",
-        "reference/chassis.c",
+        "native/chassis_proof.c",
         "-I",
         "reference",
         "-I",
