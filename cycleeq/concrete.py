@@ -13,6 +13,19 @@ from enum import IntEnum
 WORD = 2**32
 HALF = WORD // 2
 ORDER = 4
+VARIANTS = (
+    "register",
+    "early",
+    "late",
+    "warm-reset",
+    "hold",
+    "rebase",
+    "unsigned",
+    "duplicate",
+    "half-range",
+    "equal-time",
+    "mask-order",
+)
 
 
 class Health(IntEnum):
@@ -83,20 +96,42 @@ class Register:
     saved: Sample | None = None
     failed: bool = False
 
-    def step(self, frame: Sample, window: int) -> tuple[Register, Output]:
+    def step(
+        self, frame: Sample, window: int, variant: str = "register"
+    ) -> tuple[Register, Output]:
         check_window(window)
+        if variant not in VARIANTS:
+            raise ValueError(variant)
         backwards = False
         if self.saved is not None:
             offset = (frame.seq - self.saved.seq) & (WORD - 1)
+            wrong_seq = offset == 0 or bool(offset & HALF)
+            if variant == "unsigned":
+                wrong_seq = frame.seq <= self.saved.seq
+            elif variant == "duplicate":
+                wrong_seq = bool(offset & HALF)
+            elif variant == "half-range":
+                wrong_seq = offset == 0 or offset > HALF
             backwards = (
-                frame.stamp <= self.saved.stamp or offset == 0 or bool(offset & HALF)
+                wrong_seq
+                or frame.stamp < self.saved.stamp
+                or (variant != "equal-time" and frame.stamp == self.saved.stamp)
             )
+            if variant == "mask-order" and frame.missing:
+                backwards = False
         flags = int(frame.missing) | (ORDER if backwards else 0)
         if flags:
-            return Register(0, self.saved, True), Output(Health.DEGRADED, flags)
+            retained = self.bits if variant == "hold" else int(variant == "warm-reset")
+            saved = frame if variant == "rebase" else self.saved
+            return Register(retained, saved, True), Output(Health.DEGRADED, flags)
         mask = (1 << window) - 1
         bits = ((self.bits << 1) | 1) & mask
         phase = Health.DEGRADED if self.failed else Health.WAITING
+        ready = bits == mask
+        if variant == "early":
+            ready = bits >= mask >> 1
+        if variant == "late":
+            ready = self.bits == mask
         return Register(bits, frame, self.failed), Output(
-            Health.ACTIVE if bits == mask else phase, 0
+            Health.ACTIVE if ready else phase, 0
         )
