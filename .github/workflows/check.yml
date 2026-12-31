@@ -14,3 +14,10 @@ jobs:
       - run: python -m pytest -q
       - run: python -m cycleeq prove --export build/obligations
       - run: python -m cycleeq replay reference/demo-drop_and_late.csv
+      - run: cmake -S native -B build/native -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build/native --parallel 2
+      - run: python -m cycleeq.bench --native build/native/gate_replay
+      - name: Compare native counts and every induction outcome
+        run: |
+          diff -u results/induction.json build/results/induction.json
+          diff -u results/native.json build/results/native.json

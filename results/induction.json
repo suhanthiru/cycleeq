@@ -1,0 +1,1102 @@
+[
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 1,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 2,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 3,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 4,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 5,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 6,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 7,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 8,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 9,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 10,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 11,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 12,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 13,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 14,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 15,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 16,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 17,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 18,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 19,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 20,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 21,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 22,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 23,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 24,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 25,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 26,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 27,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 28,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 29,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 30,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 31,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 32,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 33,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 34,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 35,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 36,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 37,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 38,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 39,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 40,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 41,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 42,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 43,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 44,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 45,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 46,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 47,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 48,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 49,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 50,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 51,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 52,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 53,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 54,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 55,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 56,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 57,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 58,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 59,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 60,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 61,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 62,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 63,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 64,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 65,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 66,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 67,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 68,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 69,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 70,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 71,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 72,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 73,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 74,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 75,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 76,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 77,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 78,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 79,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 80,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 81,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 82,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 83,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 84,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 85,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 86,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 87,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 88,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 89,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 90,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 91,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 92,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 93,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 94,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 95,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 96,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 97,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 98,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 99,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  },
+  {
+    "status": "proved",
+    "variant": "register",
+    "window": 100,
+    "obligations": {
+      "nonempty": "sat",
+      "initial": "unsat",
+      "outputs": "unsat",
+      "preserved": "unsat"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "divergences": {
+    "traces": 10,
+    "samples": 32
+  },
+  "register": {
+    "traces": 400,
+    "samples": 123600
+  }
+}

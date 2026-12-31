@@ -1,0 +1,700 @@
+[
+  {
+    "variant": "early",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 4,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 1,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 2,
+        "register": "00011",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 2,
+        "input": {
+          "seq": 2,
+          "stamp": 6,
+          "missing": false
+        },
+        "streak": 3,
+        "register": "00111",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 3,
+        "input": {
+          "seq": 3,
+          "stamp": 7,
+          "missing": false
+        },
+        "streak": 4,
+        "register": "01111",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "ACTIVE",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "late",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 5,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 1,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 2,
+        "register": "00011",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 2,
+        "input": {
+          "seq": 2,
+          "stamp": 6,
+          "missing": false
+        },
+        "streak": 3,
+        "register": "00111",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 3,
+        "input": {
+          "seq": 3,
+          "stamp": 7,
+          "missing": false
+        },
+        "streak": 4,
+        "register": "01111",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 4,
+        "input": {
+          "seq": 4,
+          "stamp": 8,
+          "missing": false
+        },
+        "streak": 5,
+        "register": "11111",
+        "left": [
+          "ACTIVE",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "warm-reset",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 5,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": true
+        },
+        "streak": 0,
+        "register": "00001",
+        "left": [
+          "DEGRADED",
+          1
+        ],
+        "right": [
+          "DEGRADED",
+          1
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 1,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00011",
+        "left": [
+          "DEGRADED",
+          0
+        ],
+        "right": [
+          "DEGRADED",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 2,
+        "input": {
+          "seq": 2,
+          "stamp": 6,
+          "missing": false
+        },
+        "streak": 2,
+        "register": "00111",
+        "left": [
+          "DEGRADED",
+          0
+        ],
+        "right": [
+          "DEGRADED",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 3,
+        "input": {
+          "seq": 3,
+          "stamp": 7,
+          "missing": false
+        },
+        "streak": 3,
+        "register": "01111",
+        "left": [
+          "DEGRADED",
+          0
+        ],
+        "right": [
+          "DEGRADED",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 4,
+        "input": {
+          "seq": 4,
+          "stamp": 8,
+          "missing": false
+        },
+        "streak": 4,
+        "register": "11111",
+        "left": [
+          "DEGRADED",
+          0
+        ],
+        "right": [
+          "ACTIVE",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "hold",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 6,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 1,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 2,
+        "register": "00011",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 2,
+        "input": {
+          "seq": 2,
+          "stamp": 6,
+          "missing": false
+        },
+        "streak": 3,
+        "register": "00111",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 3,
+        "input": {
+          "seq": 3,
+          "stamp": 7,
+          "missing": false
+        },
+        "streak": 4,
+        "register": "01111",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 4,
+        "input": {
+          "seq": 0,
+          "stamp": 8,
+          "missing": false
+        },
+        "streak": 0,
+        "register": "01111",
+        "left": [
+          "DEGRADED",
+          4
+        ],
+        "right": [
+          "DEGRADED",
+          4
+        ],
+        "different": false
+      },
+      {
+        "tick": 5,
+        "input": {
+          "seq": 5,
+          "stamp": 9,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "11111",
+        "left": [
+          "DEGRADED",
+          0
+        ],
+        "right": [
+          "ACTIVE",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "rebase",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 2,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": true
+        },
+        "streak": 0,
+        "register": "00000",
+        "left": [
+          "DEGRADED",
+          1
+        ],
+        "right": [
+          "DEGRADED",
+          1
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 0,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00000",
+        "left": [
+          "DEGRADED",
+          0
+        ],
+        "right": [
+          "DEGRADED",
+          4
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "unsigned",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 2,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 4294967295,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 0,
+        "register": "00011",
+        "left": [
+          "DEGRADED",
+          4
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "duplicate",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 2,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 0,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 0,
+        "register": "00011",
+        "left": [
+          "DEGRADED",
+          4
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "half-range",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 2,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 2147483648,
+          "stamp": 5,
+          "missing": false
+        },
+        "streak": 0,
+        "register": "00011",
+        "left": [
+          "DEGRADED",
+          4
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "equal-time",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 2,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 1,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 0,
+        "register": "00011",
+        "left": [
+          "DEGRADED",
+          4
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": true
+      }
+    ]
+  },
+  {
+    "variant": "mask-order",
+    "window": 5,
+    "scenario": "any",
+    "status": "different",
+    "length": 2,
+    "trace": [
+      {
+        "tick": 0,
+        "input": {
+          "seq": 0,
+          "stamp": 4,
+          "missing": false
+        },
+        "streak": 1,
+        "register": "00001",
+        "left": [
+          "WAITING",
+          0
+        ],
+        "right": [
+          "WAITING",
+          0
+        ],
+        "different": false
+      },
+      {
+        "tick": 1,
+        "input": {
+          "seq": 0,
+          "stamp": 5,
+          "missing": true
+        },
+        "streak": 0,
+        "register": "00000",
+        "left": [
+          "DEGRADED",
+          5
+        ],
+        "right": [
+          "DEGRADED",
+          1
+        ],
+        "different": true
+      }
+    ]
+  }
+]
