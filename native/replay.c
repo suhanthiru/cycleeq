@@ -1,19 +1,9 @@
-#include "chassis.h"
+#include "fixture.h"
 #include "gate.h"
 #include <inttypes.h>
 #include <math.h>
 #include <stdio.h>
 #include <string.h>
-
-/* The base calibration in reference/calibration.json. Synthetic samples
-   carry fixed positive demand to make an unexpected enable observable. */
-static CCConfig config(uint32_t window) {
-    const CCConfig c = {
-        0.01, 0.327, 1.6, 1.26, 1.54, 2.0, 1250.0, 9500.0,
-        0.095, 2800.0, 7000.0, 0.0, 0.0, 0.68, 0.0025, 0.035, window
-    };
-    return c;
-}
 
 int main(void) {
     CCController ref;
@@ -33,13 +23,7 @@ int main(void) {
                       &seq, &capture, &missing) != 3) return 4;
             const uint32_t now = i+4u;
             if (capture > now || now-capture > 3u || missing > 1u) return 5;
-            CCFrame f = {0};
-            f.sequence = seq;
-            f.captured_s = (double)capture * 0.01;
-            f.wheel_valid_mask = missing ? 0 : CC_ALL_WHEELS;
-            f.demand_nm = 2500;
-            f.vx_mps = 6;
-            for (int w=0; w<CC_WHEELS; ++w) f.wheel_radps[w] = 6.0/c.radius_m;
+            CCFrame f = fixture_sample(&c, seq, capture, missing != 0);
             CCOutput out;
             cc_step(&ref, &f, (double)now * 0.01, &out);
             for (int w=0; w<CC_WHEELS; ++w) {
