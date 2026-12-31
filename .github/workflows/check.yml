@@ -21,3 +21,14 @@ jobs:
         run: |
           diff -u results/induction.json build/results/induction.json
           diff -u results/native.json build/results/native.json
+  c-induction:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract pinned CBMC locally
+        run: |
+          curl -fsSL --retry 3 https://github.com/diffblue/cbmc/releases/download/cbmc-6.11.0/ubuntu-24.04-cbmc-6.11.0-Linux.deb -o cbmc.deb
+          echo 'b3721aa541038384d7801ea3aeabbcddc3e8845ac8f1cbff637cf8dec7481ac8  cbmc.deb' | sha256sum -c -
+          dpkg-deb -x cbmc.deb build/tools
+          echo "$GITHUB_WORKSPACE/build/tools/usr/bin" >> "$GITHUB_PATH"
+      - run: python3 native/verify.py

@@ -1,0 +1,85 @@
+{
+  "version": "6.11.0 (cbmc-6.11.0)",
+  "results": [
+    {
+      "variant": "BASE",
+      "invocation": [
+        "cbmc",
+        "native/induction.c",
+        "native/gate.c",
+        "reference/chassis.c",
+        "-I",
+        "reference",
+        "-I",
+        "native",
+        "--c11",
+        "--unwind",
+        "6",
+        "--unwinding-assertions",
+        "--slice-formula",
+        "--drop-unused-functions",
+        "-DCYCLE_VARIANT=BASE"
+      ],
+      "summary": [
+        "** 0 of 906 failed (1 iterations)"
+      ],
+      "obligations": [
+        "[main.assertion.1] line 66 assertion valid: SUCCESS",
+        "[main.assertion.2] line 95 assertion x.health == y.health: SUCCESS",
+        "[main.assertion.3] line 96 assertion x.reject_flags == y.flags: SUCCESS",
+        "[main.assertion.4] line 99 assertion c.last_demand_direction == 0: SUCCESS",
+        "[main.assertion.5] line 101 assertion c.prior_torque_nm[i] == 0.0: SUCCESS",
+        "[main.assertion.6] line 102 assertion c.integral[i] == 0.0: SUCCESS",
+        "[main.assertion.7] line 103 assertion x.torque_nm[i] == 0.0: SUCCESS",
+        "[related.assertion.1] line 47 assertion n <= window: SUCCESS",
+        "[related.assertion.2] line 48 assertion (g->low & ones(window)) == ones(n): SUCCESS",
+        "[related.assertion.3] line 49 assertion (g->high & upper(window)) == upper(n): SUCCESS",
+        "[related.assertion.4] line 50 assertion g->seen == (c->has_sample != 0): SUCCESS",
+        "[related.assertion.5] line 51 assertion g->seq == c->last_sequence: SUCCESS",
+        "[related.assertion.6] line 52 assertion (double)g->capture == c->last_sample_s: SUCCESS",
+        "[related.assertion.7] line 53 assertion c->health == (n == window ? CC_ACTIVE : g->failed ? CC_DEGRADED : CC_WAITING): SUCCESS",
+        "[tan.assertion.1] line 33 assertion angle == 0.0: SUCCESS"
+      ]
+    },
+    {
+      "variant": "EARLY",
+      "invocation": [
+        "cbmc",
+        "native/induction.c",
+        "native/gate.c",
+        "reference/chassis.c",
+        "-I",
+        "reference",
+        "-I",
+        "native",
+        "--c11",
+        "--unwind",
+        "6",
+        "--unwinding-assertions",
+        "--slice-formula",
+        "--drop-unused-functions",
+        "-DCYCLE_VARIANT=EARLY"
+      ],
+      "summary": [
+        "** 1 of 906 failed (2 iterations)"
+      ],
+      "obligations": [
+        "[main.assertion.1] line 66 assertion valid: SUCCESS",
+        "[main.assertion.2] line 95 assertion x.health == y.health: FAILURE",
+        "[main.assertion.3] line 96 assertion x.reject_flags == y.flags: SUCCESS",
+        "[main.assertion.4] line 99 assertion c.last_demand_direction == 0: SUCCESS",
+        "[main.assertion.5] line 101 assertion c.prior_torque_nm[i] == 0.0: SUCCESS",
+        "[main.assertion.6] line 102 assertion c.integral[i] == 0.0: SUCCESS",
+        "[main.assertion.7] line 103 assertion x.torque_nm[i] == 0.0: SUCCESS",
+        "[related.assertion.1] line 47 assertion n <= window: SUCCESS",
+        "[related.assertion.2] line 48 assertion (g->low & ones(window)) == ones(n): SUCCESS",
+        "[related.assertion.3] line 49 assertion (g->high & upper(window)) == upper(n): SUCCESS",
+        "[related.assertion.4] line 50 assertion g->seen == (c->has_sample != 0): SUCCESS",
+        "[related.assertion.5] line 51 assertion g->seq == c->last_sequence: SUCCESS",
+        "[related.assertion.6] line 52 assertion (double)g->capture == c->last_sample_s: SUCCESS",
+        "[related.assertion.7] line 53 assertion c->health == (n == window ? CC_ACTIVE : g->failed ? CC_DEGRADED : CC_WAITING): SUCCESS",
+        "[tan.assertion.1] line 33 assertion angle == 0.0: SUCCESS"
+      ]
+    }
+  ]
+}
