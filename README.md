@@ -24,7 +24,7 @@ both C implementations as embedded WebAssembly, entirely offline.
 
 | Question | Evidence |
 |---|---|
-| Does the clean register agree for arbitrary trace lengths? | [Z3 relational induction for 100/100 window sizes](results/induction.json) |
+| Does the clean register agree for arbitrary trace lengths? | [Z3 relational induction for 100/100 window sizes](results/induction.json), [all 400 queries rechecked by cvc5](results/crosscheck.json) |
 | Does the C code preserve the relation? | [CBMC checks reset and one arbitrary step](results/cbmc.json) on a fixed stationary fixture. The early-enable control fails as required. |
 | Can the model distinguish faulty rewrites? | [10/10 mutations](results/divergences.json) have shortest witnesses of 2–6 ticks under the default input envelope. All replay in C. |
 | Do the native programs match their Python models? | [123,600 additional samples](results/native.json) across 400 positive-demand traces |
@@ -97,6 +97,14 @@ clear, and the corresponding phase. A sticky failure bit distinguishes initial
 waiting from recovery. A satisfiable relation alone is insufficient. Separate
 queries check the reset pair, observations, and successor relation. Exported
 SMT-LIB queries include the satisfiable nonemptiness check.
+
+The [second solver](cycleeq/crosscheck.py) also constructs a fresh,
+unmerged formula for each prefix. It checks all earlier outputs for
+agreement in that query. This avoids relying on the primary checker's
+substitution step. Both solvers agree on all minimum lengths. The two
+paths share the symbolic step definitions, so this check alone would
+miss an error in those definitions. Replaying cvc5's own assignments
+through Python and C supplies another check.
 
 ## Audit trail
 

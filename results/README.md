@@ -5,15 +5,19 @@
 | [Induction](induction.json) | One product-machine proof per supported recovery window, 1 through 100 |
 | [Shortest traces](divergences.json) | Per-tick inputs, health, rejection bits, streak and register for ten intentional faults |
 | [C replay counts](native.json) | Number of traces and samples checked against both compiled implementations |
+| [Second solver](crosscheck.json) | 400 cvc5 induction decisions plus 42 fresh prefix queries, with C replay of all eleven cvc5 counterexamples |
+| [CBMC record](cbmc.json) | Stationary C harness, baseline and early-enable control |
 
 ```sh
 cmake -S native -B build/native -DCMAKE_BUILD_TYPE=Release
 cmake --build build/native --config Release
 python -m cycleeq.bench --native build/native/gate_replay
+python -m cycleeq.crosscheck --native build/native/gate_replay
 ```
 
-On Visual Studio use `build/native/Release/gate_replay.exe` in the last
-command. Results go under `build/results`. Witnesses can differ by solver
+Install the test dependencies for cvc5. On Visual Studio use
+`build/native/Release/gate_replay.exe` in both Python commands.
+Results go under `build/results`. Witnesses can differ by solver
 version. The recorded witnesses are independently replayed in the test suite.
 
 The C harness links the pinned, unmodified reference controller and a

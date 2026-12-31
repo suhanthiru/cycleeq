@@ -30,10 +30,12 @@ jobs:
       - run: cmake -S native -B build/native -DCMAKE_BUILD_TYPE=Release
       - run: cmake --build build/native --parallel 2
       - run: python -m cycleeq.bench --native build/native/gate_replay
+      - run: python -m cycleeq.crosscheck --native build/native/gate_replay
       - name: Compare native counts and every induction outcome
         run: |
           diff -u results/induction.json build/results/induction.json
           diff -u results/native.json build/results/native.json
+          diff -u results/crosscheck.json build/results/crosscheck.json
   c-induction:
     runs-on: ubuntu-24.04
     steps:

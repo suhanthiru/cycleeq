@@ -1,0 +1,133 @@
+{
+  "solver": "cvc5 1.3.2",
+  "induction": {
+    "sat": 100,
+    "unsat": 300
+  },
+  "fresh_bmc_queries": 42,
+  "distinctions": [
+    {
+      "variant": "early",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "unsat",
+        "unsat",
+        "sat"
+      ],
+      "minimum": 4
+    },
+    {
+      "variant": "late",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "sat"
+      ],
+      "minimum": 5
+    },
+    {
+      "variant": "warm-reset",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "sat"
+      ],
+      "minimum": 5
+    },
+    {
+      "variant": "hold",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "sat"
+      ],
+      "minimum": 6
+    },
+    {
+      "variant": "rebase",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "sat"
+      ],
+      "minimum": 2
+    },
+    {
+      "variant": "unsigned",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "sat"
+      ],
+      "minimum": 2
+    },
+    {
+      "variant": "duplicate",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "sat"
+      ],
+      "minimum": 2
+    },
+    {
+      "variant": "half-range",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "sat"
+      ],
+      "minimum": 2
+    },
+    {
+      "variant": "equal-time",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "sat"
+      ],
+      "minimum": 2
+    },
+    {
+      "variant": "mask-order",
+      "scenario": "any",
+      "depths": [
+        "unsat",
+        "sat"
+      ],
+      "minimum": 2
+    },
+    {
+      "variant": "warm-reset",
+      "scenario": "recovery",
+      "depths": [
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "sat"
+      ],
+      "minimum": 10
+    }
+  ],
+  "native_replay": {
+    "traces": 11,
+    "samples": 42
+  }
+}
