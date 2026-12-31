@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#102335" />
+    <title>CycleEq · Trace explorer</title>
+    <style>
+      @@style.css@@
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#faults" aria-label="CycleEq, fault explorer">
+          <svg
+            width="36"
+            height="32"
+            viewBox="0 0 36 32"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M1 13h8V4h10v9h16" stroke="#1164bd" stroke-width="3" />
+            <path
+              d="M1 27h8v-9h17v9h9"
+              stroke="#ec672e"
+              stroke-width="3"
+            /></svg
+          >CycleEq
+        </a>
+        <nav aria-label="Views">
+          <a href="#faults">Fault explorer</a>
+          <a href="#recording">Recorded run</a>
+          <a href="#proof">Proof</a>
+        </nav>
+        <a class="repo" href="https://github.com/suhanthiru/cycleeq"
+          >Source ↗</a
+        >
+      </div>
+    </header>
+    <noscript
+      >This page requires JavaScript and WebAssembly. The stored traces are in
+      results/divergences.json.</noscript
+    >
+    <main class="wrap">
+      <div id="error" role="alert" hidden></div>
+      <section id="faults" aria-label="Fault explorer">
+        <div class="intro">
+          <div>
+            <div class="eyebrow">
+              Controller replay &nbsp; / &nbsp; C11 → WebAssembly
+            </div>
+            <h1 id="caseTitle"></h1>
+            <p id="explain"></p>
+          </div>
+          <label class="selectbox">Trace<select id="scenario"></select></label>
+        </div>
+        <section class="trace" aria-label="Comparison timeline">
+          <div class="tracehead">
+            <span class="live">100 Hz &nbsp; / &nbsp; 10 ms per tick</span>
+            <button
+              class="status"
+              id="first"
+              title="Jump to the first disagreement"
+            ></button>
+          </div>
+          <div class="scope" id="scope"><div id="timing"></div></div>
+          <div class="playback">
+            <button class="icon" id="prev" aria-label="Previous tick">‹</button>
+            <button class="play" id="play">Replay</button>
+            <button class="icon" id="next" aria-label="Next tick">›</button>
+            <input type="range" id="tick" min="0" aria-label="Inspect tick" />
+            <b id="tickLabel"></b>
+          </div>
+        </section>
+        <div class="tools">
+          <div class="readout" id="detail" aria-live="polite"></div>
+          <form id="edit">
+            <div class="split">
+              <h2>Edit this tick</h2>
+              <button type="button" class="link" id="extend">+ Add tick</button
+              ><button type="button" class="link" id="reset">
+                Reset trace
+              </button>
+            </div>
+            <div class="fields">
+              <label
+                >Sequence<input
+                  id="seq"
+                  type="number"
+                  min="0"
+                  max="4294967295"
+                  required
+              /></label>
+              <label
+                >Age<select id="age">
+                  <option value="0">0 ms</option>
+                  <option value="1">10 ms</option>
+                  <option value="2">20 ms</option>
+                  <option value="3">30 ms</option>
+                </select></label
+              >
+              <label
+                >Window<input
+                  id="windowSize"
+                  type="number"
+                  min="1"
+                  max="100"
+                  required
+              /></label>
+            </div>
+            <div class="split">
+              <label class="check"
+                ><input type="checkbox" id="missing" /> Missing input</label
+              ><button class="primary">Apply &amp; rerun</button>
+            </div>
+            <small
+              >The window applies to the whole trace. Change a sequence or a
+              sample age to test packet order.</small
+            >
+          </form>
+        </div>
+        <div class="sourceLine">
+          <span id="provenance"></span
+          ><a
+            href="https://github.com/suhanthiru/cycleeq/blob/main/cycleeq/checker.py"
+            >Inspect the checker ↗</a
+          >
+        </div>
+      </section>
+      <section id="recording" hidden aria-label="Recorded simulation">
+        <div class="intro">
+          <div>
+            <div class="eyebrow">
+              Software-in-the-loop &nbsp; / &nbsp; 600 samples
+            </div>
+            <h1>Forty milliseconds to recover</h1>
+            <p>
+              The first accepted frame arrives at 1.92 s. The gate opens on the
+              fifth at 1.96 s. Compare the recorded demand with the controller’s
+              command.
+            </p>
+          </div>
+          <button id="zoom">Show all 6 seconds</button>
+        </div>
+        <section class="trace">
+          <div class="tracehead">
+            <span class="orange">— Requested torque</span
+            ><span class="aqua">— Commanded torque</span
+            ><span class="units">N·m</span>
+          </div>
+          <div id="graph"></div>
+          <div class="playback">
+            <button id="back" class="icon" aria-label="Previous sample">
+              ‹</button
+            ><button id="forward" class="icon" aria-label="Next sample">
+              ›
+            </button>
+            <input
+              type="range"
+              id="sample"
+              aria-label="Inspect simulated time"
+            /><b id="time"></b>
+          </div>
+        </section>
+        <div class="events">
+          <button data-jump="4">0.04 s · startup</button
+          ><button data-jump="170">1.70 s · loss</button
+          ><button data-jump="192">1.92 s · valid</button
+          ><button data-jump="196">1.96 s · active</button>
+        </div>
+        <div id="reading" class="readout" aria-live="polite"></div>
+        <div class="sourceLine">
+          <span
+            >The simulation logged rejection masks, without the raw packet
+            sequences.</span
+          ><a
+            href="https://github.com/suhanthiru/cycleeq/blob/main/reference/demo-drop_and_late.csv"
+            >View the CSV ↗</a
+          >
+        </div>
+      </section>
+      <section id="proof" hidden aria-label="Proof boundary">
+        <div class="intro">
+          <div>
+            <div class="eyebrow">
+              Relational induction &nbsp; / &nbsp; 100 windows
+            </div>
+            <h1>Why the clean rewrite agrees</h1>
+            <p>
+              A counter records the accepted streak. A register shifts in a one
+              for each accepted sample. After a rejection, both must start from
+              zero.
+            </p>
+          </div>
+        </div>
+        <div class="identity">
+          <label
+            >Recovery window<input
+              id="n"
+              type="range"
+              min="1"
+              max="100"
+              value="5"
+          /></label>
+          <label
+            >Accepted streak<input
+              id="streak"
+              type="range"
+              min="0"
+              max="5"
+              value="4"
+          /></label>
+          <div id="relation" aria-live="polite"></div>
+        </div>
+        <div class="proofgrid">
+          <article>
+            <span class="eyebrow">01 &nbsp; SAT</span>
+            <h2>There is a related pair</h2>
+            <p>
+              The invariant has a model. The low n bits contain consecutive
+              ones, with the remaining window bits clear.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">02 &nbsp; UNSAT</span>
+            <h2>Reset establishes it</h2>
+            <p>
+              Neither side holds an earlier frame. Both start waiting, with an
+              empty history.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">03 &nbsp; UNSAT</span>
+            <h2>Outputs agree</h2>
+            <p>
+              No related state and shared input can produce different health
+              codes or rejection masks in the clean gate.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">04 &nbsp; UNSAT</span>
+            <h2>Every step preserves it</h2>
+            <p>
+              Each possible next pair remains related. Induction extends the
+              argument to arbitrary trace lengths.
+            </p>
+          </article>
+        </div>
+        <p class="boundary">
+          <b>Scope.</b> The symbolic proof assumes 32-bit sequence numbers,
+          nonwrapping capture ticks and a missing-input flag. CBMC checks the
+          corresponding C step on a stationary, zero-demand fixture. The
+          editable runs exercise positive demand. No claim covers full torque
+          calculations, vehicle dynamics or physical safety.
+        </p>
+        <div class="sourceLine">
+          <a
+            href="https://github.com/suhanthiru/cycleeq/blob/main/results/induction.json"
+            >Z3 obligations ↗</a
+          ><a
+            href="https://github.com/suhanthiru/cycleeq/blob/main/native/README.md"
+            >C proof boundary ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      CycleEq &nbsp; / &nbsp; Local simulation &nbsp; · &nbsp; All edits stay in
+      this tab
+    </footer>
+    <script>
+      "use strict";
+      const BINARY = "@@WASM@@";
+      const DATA = @@DATA@@;
+      @@runtime.js@@
+      @@player.js@@
+    </script>
+  </body>
+</html>

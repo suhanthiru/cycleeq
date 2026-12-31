@@ -11,6 +11,7 @@ dependencies = ["z3-solver==4.15.4.0"]
 
 [project.optional-dependencies]
 test = ["pytest>=8", "hypothesis>=6"]
+web = ["ziglang==0.14.1", "playwright==1.60.0"]
 
 [tool.setuptools]
 packages = ["cycleeq"]

@@ -1,10 +1,43 @@
 # CycleEq
 
-When a controller drops a sensor sample, can a rewrite let torque resume one
-10 ms tick early?
+[![Verification](https://github.com/suhanthiru/cycleeq/actions/workflows/check.yml/badge.svg)](https://github.com/suhanthiru/cycleeq/actions/workflows/check.yml)
 
-The reference is the recovery gate in a [100 Hz C11 chassis
-testbench](reference/README.md). A counter counts consecutive acceptable frames.
+**Can a rewrite reopen a controller’s gate one tick early?** At 100 Hz,
+one stale register bit is enough. CycleEq checks a C counter against a
+shift register, proves when they agree and finds the shortest input that
+exposes each of ten intentionally faulty rewrites.
+
+[Download the offline explorer](https://github.com/suhanthiru/cycleeq/raw/refs/heads/main/docs/index.html)
+ · [C proof scope](native/README.md)
+ · [Ten counterexamples](results/divergences.json)
+ · [Reproduce the checks](results/README.md)
+
+[![After the loss at tick 5, four good frames cause the faulty register to enable at tick 9 while the counter stays degraded.](docs/recovery.png)](demo/README.md)
+
+Open [docs/index.html](docs/index.html) locally. Click **Add tick** to
+see the reference recover at tick 10. Choose **Try clean rewrite** to
+remove the fault. Edit a sensor input or select **Repeated sequence** to
+see how an ordering error changes the rejection mask. The explorer runs
+both C implementations as embedded WebAssembly, entirely offline.
+
+## What passed
+
+| Question | Evidence |
+|---|---|
+| Does the clean register agree for arbitrary trace lengths? | [Z3 relational induction for 100/100 window sizes](results/induction.json) |
+| Does the C code preserve the relation? | [CBMC checks reset and one arbitrary step](results/cbmc.json) on a fixed stationary fixture. The early-enable control fails as required. |
+| Can the model distinguish faulty rewrites? | [10/10 mutations](results/divergences.json) have shortest witnesses of 2–6 ticks under the default input envelope. All replay in C. |
+| Do the native programs match their Python models? | [123,600 additional samples](results/native.json) across 400 positive-demand traces |
+| Does the recorded controller follow the recovery rule? | [600 software-in-the-loop samples](reference/demo-drop_and_late.csv) with both loss and lateness |
+
+The picture shows a separate **recovery-only** scenario. Requiring a
+successful startup before the loss increases the shortest warm-reset
+witness from five ticks to ten.
+
+## Why this controller
+
+The reference is the recovery gate in my [100 Hz C11 chassis
+testbench](reference/README.md). The counter records consecutive acceptable frames.
 A second implementation shifts accepted frames into a bit register. The observable
 outputs are the health state and rejection mask. Closed gates must request zero
 torque. Vehicle dynamics, payload decoding and the enabled torque law are outside
@@ -64,3 +97,13 @@ clear, and the corresponding phase. A sticky failure bit distinguishes initial
 waiting from recovery. A satisfiable relation alone is insufficient. Separate
 queries check the reset pair, observations, and successor relation. Exported
 SMT-LIB queries include the satisfiable nonemptiness check.
+
+## Audit trail
+
+- [Two concrete machines](cycleeq/concrete.py) and their [symbolic encodings](cycleeq/symbolic.py)
+- [Pinned controller](reference/chassis.c), [C rewrite](native/gate.c) and [C harness](native/induction.c)
+- [WebAssembly build and tests](demo/README.md) and [verification workflow](.github/workflows/check.yml)
+
+CycleEq is an AI-assisted verification project. OpenAI Codex helped implement
+the checker, proofs, experiments, interface and documentation. The original
+testbench is pinned separately. This study makes no physical safety claim.
